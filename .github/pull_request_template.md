@@ -1,30 +1,31 @@
-## Please describe your changes
+## Related work
 
-[add a description of your changes here]
+- [Link the assigned public issue unless this is a trivial fix. Add relevant public PRs, Discussions, or previews. Use `Fixes` or `Closes` only for issues this PR resolves.]
+- [For a backport, link the original PR and name the target branch. Flag fixes that also need a stable backport.]
 
-## How did you accomplish your changes
+## Summary
 
-[add a detailed description of how you accomplished your changes here]
+- [Explain what prompted the change and why it matters.]
 
-## How have you tested your changes
+## Changes
 
-[add a detailed description of how you tested your changes here]
+- [Say what changes for users or maintainers and what must stay the same.]
+- [Name the docs you updated or explain why none are needed.]
 
-## How can we verify your changes
+## Review focus
 
-[add a detailed description of how we can verify your changes here]
+- [Link the file and exact line range. Say what a human needs to decide and what depends on it.]
 
-## Remarks
+## Testing
 
-[add any additional remarks here]
+- [Say what you checked, what it showed, and what still needs checking.]
 
-## Checklist
+The human author checks the evidence, resolves findings, and owns the merge decision.
 
-- [ ] The changes are not breaking the editor
-- [ ] Added tests where possible
-- [ ] Followed the guidelines
-- [ ] Fixed linting issues
+- [ ] I ran the required checks and noted any gaps above.
+- [ ] I added a changeset if this affects users, including changes to a public API.
+- [ ] I checked the backport and maintenance rules if this targets a release branch.
 
-## Related issues
+<!-- Remove prompts that do not apply. Follow the contribution guide for review and release requirements. -->
 
-[add a link to the related issues here]
+<!-- If you used AI, say what it helped with in a separate closing paragraph. -->
